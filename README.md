@@ -6,6 +6,14 @@ Departures and arrivals on the ground radar.
 
 ![DEP ARR List](images/dep-arr-list.png)
 
+## Install and use, in short
+
+1. Download [`DEP-ARR-List-Setup.exe`](download/DEP-ARR-List-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **DEP-ARR-List.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRARR` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **DEP / ARR List** shows the next departures with the take-off time and the next arrivals.

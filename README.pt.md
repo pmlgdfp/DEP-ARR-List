@@ -6,6 +6,14 @@ Partidas e chegadas no radar de solo.
 
 ![DEP ARR List](images/dep-arr-list.png)
 
+## Instalar e usar, em resumo
+
+1. Descarrega [`DEP-ARR-List-Setup.exe`](download/DEP-ARR-List-Setup.exe?raw=true), fecha o EuroScope e abre o instalador. Escolhe a pasta **Plugins** do pacote da tua vACC.
+2. Abre o EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **DEP-ARR-List.dll**. Na mesma janela, passa os teus ecrãs para a lista **Allowed to draw on types**.
+3. A janela aparece no radar. Escreve `.LFRARR` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
+
+## Introdução
+
 ### O que é
 
 A **DEP / ARR List** mostra as próximas partidas com a hora de descolagem e as próximas chegadas.
