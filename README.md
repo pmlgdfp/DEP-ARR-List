@@ -63,6 +63,16 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 1. Close EuroScope.
 2. Copy **DEP-ARR-List.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
 
+### Lines of the settings
+
+Only by hand. The quick way and the installer already add them.
+
+This way the arrival list of Ground Radar stays closed at the start.
+
+| File | Where | What to type |
+|---|---|---|
+| `GRpluginSettingsLocal.txt` (Ground Radar folder) | At the bottom, for each airport | `[LPFR]` `List_Arrival=0` |
+
 ### Loading the plug-in in EuroScope
 
 Only for the normal way and by hand. The quick way already does this.

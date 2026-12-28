@@ -1,0 +1,4 @@
+block DEP-ARR-LIST
+each GRplugin.dll GRpluginSettingsLocal.txt GRpluginSettings.txt
+List_Arrival=0
+end
