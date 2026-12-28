@@ -2,13 +2,15 @@
 
 Partidas e chegadas no radar de solo.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/DEP-ARR-List-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest) · [Manual em PDF](manual/DEP-ARR-List-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/DEP-ARR-List/total?label=downloads)
 
 ![DEP ARR List](images/dep-arr-list.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`DEP-ARR-List-Quick.exe`](download/DEP-ARR-List-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`DEP-ARR-List-Quick.exe`](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest/download/DEP-ARR-List-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRARR` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **DEP / ARR List** mostra as próximas partidas com a hora de descolagem e as 
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`DEP-ARR-List-Quick.exe`](download/DEP-ARR-List-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`DEP-ARR-List-Setup.exe`](download/DEP-ARR-List-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`DEP-ARR-List.zip`](download/DEP-ARR-List.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`DEP-ARR-List.dll`](download/DEP-ARR-List.dll?raw=true) | Só o plugin. |
+| [`DEP-ARR-List-Quick.exe`](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest/download/DEP-ARR-List-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`DEP-ARR-List-Setup.exe`](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest/download/DEP-ARR-List-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`DEP-ARR-List.zip`](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest/download/DEP-ARR-List.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`DEP-ARR-List.dll`](https://github.com/pmlgdfp/DEP-ARR-List/releases/latest/download/DEP-ARR-List.dll) | Só o plugin. |
 
 ### Rápido
 
